@@ -1,0 +1,13 @@
+[project]
+name = "agentlens"
+version = "0.1.0"
+description = "AI Agent Lens - LLM-powered search and analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+    "ollama>=0.6.1",
+    "streamlit>=1.30.0",
+    "python-dotenv>=1.0.0",
+    "pandas>=2.0.0",
+]
